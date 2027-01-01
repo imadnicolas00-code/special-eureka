@@ -1,0 +1,17 @@
+{
+  "name": "ai-context-sync",
+  "version": "1.0.0",
+  "description": "One source of truth for your AI context. Sync rules and memory across Cursor, Claude Code, Codex, and GitHub Copilot.",
+  "main": "bin/aisync.js",
+  "bin": {
+    "aisync": "./bin/aisync.js"
+  },
+  "scripts": {
+    "start": "node bin/aisync.js"
+  },
+  "keywords": ["ai", "context", "sync", "cursor", "claude", "copilot", "cli"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
