@@ -1,0 +1,7 @@
+node_modules/
+.cursorrules
+CLAUDE.md
+.github/copilot-instructions.md
+AGENTS.md
+.DS_Store
+Thumbs.db
